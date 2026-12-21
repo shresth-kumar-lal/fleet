@@ -76,7 +76,7 @@ jobs:
       # TODO: remove this once a new version of Helm fixes it, and the ubuntu-latest image includes it https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2604-Readme.md
       - uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5.1.0
         with:
-          version: v4.3.2
+          version: v4.3.3
 
       -
         name: integration-tests-group1
@@ -103,7 +103,7 @@ jobs:
       # TODO: remove this once a new version of Helm fixes it, and the ubuntu-latest image includes it https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2604-Readme.md
       - uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5.1.0
         with:
-          version: v4.3.2
+          version: v4.3.3
 
       -
         name: integration-tests-group2
